@@ -2,7 +2,7 @@
 This document can help other IT departments in Student Affairs know what other open source or other projects are out there, opening possibility of ideas, code, and other sharing opportunities between our institutions.
 
 # Open Source Software
-These projects are either available as open source or the authors have stated they’re willing to share their code.
+These custom projects are either available as open source or the authors have stated they’re willing to share their code.
 
 ## CAPS / Counseling Services 
 * Referral database - ASP.Net - https://elections.psu.edu/caps-cpd/?campus=university%20park 
